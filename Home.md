@@ -2,7 +2,7 @@ Welcome to the automatapy wiki!
 
 This page briefly describes the goals of automatapy.
 
-# Goals:
+# Goals
 
 ## Regular languages
 - Standard operations on NFAs
