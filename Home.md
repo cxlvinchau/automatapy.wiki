@@ -5,6 +5,7 @@ This page briefly describes the goals of automatapy.
 # Goals
 
 ## Regular languages
+- Determinizing NFA ✔️
 - Standard operations on NFAs
 - Standard operations on DFAs
 - Regex support, including conversion of regex to automata
