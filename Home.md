@@ -7,7 +7,7 @@ This page briefly describes the goals of automatapy.
 ## Regular languages
 - Standard operations on NFAs
   - Determinizing NFA ✔️
-  - Acceptance
+  - Acceptance ✔️
   - Union
   - Intersection
   - Inclusion
