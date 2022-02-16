@@ -1,6 +1,8 @@
 Welcome to the automatapy wiki!
 
-# Todos:
+This page briefly describes the goals of automatapy.
+
+# Goals:
 
 ## Regular languages
 - Standard operations on NFAs
